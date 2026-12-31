@@ -37,6 +37,8 @@ vim.opt.winborder = "rounded"
 vim.opt.smoothscroll = true
 vim.opt.splitright = true
 
+vim.g.loaded_netrwPlugin = 1
+
 vim.wo.wrap = true
 vim.opt.wrap = true
 
